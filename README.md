@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on React Native, Expo & AI-powered realtime voice apps<br>
+🔭 I’m currently working on React Native, Expo & AI-powered mobile apps<br>
 👯 I’m looking to collaborate on mobile, IoT/BLE & cross-platform products<br>
 🌱 I’m currently learning system architecture & AI realtime UX<br>
 💬 Ask me about React Native, Expo, TypeScript, BLE & Web3 wallets<br>
