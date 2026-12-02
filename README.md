@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm **Hassan Ali** — Senior Software Engineer based in Lahore, Pakistan<br>
+👋 Hi, I'm **Hassan Ali** — Senior Software Engineer<br>
 🔭 I build scalable cross-platform apps with **React Native, Expo & TypeScript**<br>
 🧠 I own the full path: architecture → APIs → complex features → App Store / Play Store<br>
 📱 Shipped apps across **IoT/BLE, Web3 wallets, healthcare, logistics & booking**<br>
